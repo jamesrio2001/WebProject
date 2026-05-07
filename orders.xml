@@ -1,0 +1,7 @@
+<Orders>
+  <Order>
+    <ItemName>Latte</ItemName>
+    <Quantity>5</Quantity>
+    <Status>Success</Status>
+  </Order>
+</Orders>
